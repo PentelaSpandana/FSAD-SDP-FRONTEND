@@ -4,7 +4,7 @@
 // Base URL: http://localhost:8080
 // ============================================================
 
-const BASE_URL = "https://fsad-backend-rgzu.onrender.com";
+const BASE_URL = "http://localhost:8080";
 
 // ─── Helper: make a fetch call and handle errors uniformly ───
 async function request(method, path, body = null) {
